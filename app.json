@@ -1,25 +1,49 @@
 {
   "expo": {
-    "name": "deber6-chat-productos",
+    "name": "Al Toque",
     "slug": "deber6-chat-productos",
-    "version": "1.0.0",
+    "description": "Pregunta y te responden al toque: chat en tiempo real entre clientes y vendedores.",
+    "version": "1.1.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
+    "backgroundColor": "#12342A",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#12342A"
+    },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "ec.edu.epn.deber6chat",
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "Al Toque usa tus fotos para que puedas mostrar tus productos en el catálogo."
+      }
     },
     "android": {
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
+        "backgroundColor": "#12342A",
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "ec.edu.epn.deber6chat"
     },
     "web": {
-      "favicon": "./assets/favicon.png"
-    }
+      "favicon": "./assets/favicon.png",
+      "name": "Al Toque",
+      "shortName": "Al Toque",
+      "themeColor": "#12342A"
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Al Toque usa tus fotos para que puedas mostrar tus productos en el catálogo."
+        }
+      ]
+    ],
+    "scheme": "altoque"
   }
 }
